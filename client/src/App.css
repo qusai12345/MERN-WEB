@@ -1,0 +1,75 @@
+/* تنسيق لون الخلفية للصفحة */
+body {
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  font-family: 'Roboto', sans-serif;
+}
+
+/* تنسيق الحاوية */
+.containar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f4f4f9;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  margin: 20px auto;
+}
+
+/* تنسيق الحقول النصية */
+input[type='text'] {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+}
+
+/* تأثير عند التركيز على الحقول النصية */
+input[type='text']:focus {
+  border-color: #007BFF;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* تنسيق الزر */
+button {
+  padding: 10px 20px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: #6045a0;
+}
+
+/* تنسيق البطاقات */
+.card {
+  background-color: #ffffff;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  margin: 10px auto;
+}
+
+.card ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.card li {
+  font-size: 18px;
+  margin: 5px 0;
+  color: #333;
+}
